@@ -89,7 +89,7 @@ description: >-
     </div>
     <div class="research-card">
       <span class="research-card__num">02</span>
-      <h3>Ultra-Low Power Wireless</h3>
+      <h3>Ultra-Low Power Wireless Communications</h3>
       <p>Software algorithms and hardware design for <strong>ultra-low power wireless communication systems</strong>.</p>
     </div>
     <div class="research-card">
@@ -206,6 +206,18 @@ description: >-
       F. Zhu, J. Shen, W. Li, J. Luo, R. Zhao, L. Zhong, <strong>Bingbing Wang</strong>, X. Tian,
       "NanoScatter: An IC-System Co-design Towards Ambient IoT",
       <span class="pub-venue">GetMobile: Mobile Computing and Communications</span>, vol. 30, no. 1, pp. 40-43, 2026.
+    </li>
+    <li class="pub-item">
+      W. Li, J. Lei, F. Zhu, <strong>Bingbing Wang</strong>, L. Zhong, Z. Yang, X. Tian,
+      "iMAC: Squeeze More from Random Access with MARL for Densely-deployed IoT",
+      <span class="pub-venue"><strong>IEEE Transactions on Mobile Computing</strong></span>, 2026.
+      <span class="pub-note">(Accepted)</span>
+    </li>
+    <li class="pub-item">
+      J. Lei, Y. Sha, T. Cao, S. Wang, <strong>Bingbing Wang</strong>, F. Zhu, X. Tian,
+      "RadioMaster: Multi-Agent Autonomous Radio Signal Generation",
+      <span class="pub-venue"><strong>Journal of Communications and Information Networks</strong></span>, 2026.
+      <span class="pub-note">(Accepted)</span>
     </li>
   </ol>
 </section>
