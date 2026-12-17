@@ -278,7 +278,7 @@ description: >-
 <!-- 公共服务 -->
 <section class="section" id="service">
   <h2 class="section__title">公共服务</h2>
-  <div class="service-grid">
+  <div class="service-list">
     <div class="service-block">
       <h3>学术任职</h3>
       <ul>

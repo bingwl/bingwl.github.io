@@ -271,7 +271,7 @@ description: >-
 <!-- Public Service -->
 <section class="section" id="service">
   <h2 class="section__title">Public Service</h2>
-  <div class="service-grid">
+  <div class="service-list">
     <div class="service-block">
       <h3>Academic Appointments</h3>
       <ul>

@@ -650,9 +650,9 @@ hr {
 /* --------------------------------------------------------------------------
    Service
    -------------------------------------------------------------------------- */
-.service-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
+.service-list {
+  display: flex;
+  flex-direction: column;
   gap: 0.9rem;
 }
 

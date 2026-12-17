@@ -1,6 +1,16 @@
+{%- assign nav_en = '/' | relative_url -%}
+{%- assign nav_zh = '/zh/' | relative_url -%}
+{%- assign nav_home = nav_en -%}
+{%- assign nav_pubs = '/publications/' | relative_url -%}
+{%- assign nav_other_language = nav_zh -%}
+{%- if page.lang == 'zh' -%}
+  {%- assign nav_home = nav_zh -%}
+  {%- assign nav_pubs = nav_zh | append: '#publications' -%}
+  {%- assign nav_other_language = nav_en -%}
+{%- endif -%}
 <header class="site-header" role="banner">
   <div class="wrapper">
-    <a class="site-title" rel="author" href="{{ '/' | relative_url }}">
+    <a class="site-title" rel="author" href="{{ nav_home }}">
       <span class="site-title__name">
         {%- if page.lang == 'zh' -%}
           王冰冰
@@ -28,10 +38,6 @@
       </label>
 
       <div class="trigger">
-        {%- assign nav_home = '/' | relative_url -%}
-        {%- assign nav_pubs = '/publications/' | relative_url -%}
-        {%- assign nav_zh   = '/zh/' | relative_url -%}
-
         <a class="page-link" href="{{ nav_home }}#about">
           {%- if page.lang == 'zh' -%}关于{%- else -%}About{%- endif -%}
         </a>
@@ -55,7 +61,7 @@
         </a>
 
         <!-- Language switcher -->
-        <a class="lang-switch" href="{% if page.lang == 'zh' %}{{ nav_home }}{% else %}{{ nav_zh }}{% endif %}"
+        <a class="lang-switch" href="{{ nav_other_language }}"
            data-lang="{% if page.lang == 'zh' %}en{% else %}zh{% endif %}"
            aria-label="Switch language">
           <span class="lang-switch__icon" aria-hidden="true">
