@@ -71,13 +71,13 @@ description: >-
     <li class="pub-item">
       W. Li, J. Lei, F. Zhu, <strong>Bingbing Wang</strong>, L. Zhong, Z. Yang, X. Tian,
       "iMAC: Squeeze More from Random Access with MARL for Densely-deployed IoT",
-      <span class="pub-venue"><strong>IEEE Transactions on Mobile Computing</strong></span>, 2026.
+      <span class="pub-venue">IEEE Transactions on Mobile Computing</span>, 2026.
       <span class="pub-note">(Accepted)</span>
     </li>
     <li class="pub-item">
       J. Lei, Y. Sha, T. Cao, S. Wang, <strong>Bingbing Wang</strong>, F. Zhu, X. Tian,
       "RadioMaster: Multi-Agent Autonomous Radio Signal Generation",
-      <span class="pub-venue"><strong>Journal of Communications and Information Networks</strong></span>, 2026.
+      <span class="pub-venue">Journal of Communications and Information Networks</span>, 2026.
       <span class="pub-note">(Accepted)</span>
     </li>
   </ol>
